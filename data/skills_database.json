@@ -1,0 +1,13 @@
+{
+  "skills": [
+    "python", "java", "javascript", "c++", "c", "sql", "html", "css",
+    "react", "node.js", "django", "flask", "streamlit", "fastapi",
+    "pandas", "numpy", "scikit-learn", "tensorflow", "pytorch", "keras",
+    "machine learning", "deep learning", "nlp", "natural language processing",
+    "data analysis", "data visualization", "power bi", "tableau", "excel",
+    "git", "github", "docker", "kubernetes", "aws", "azure", "gcp",
+    "rest api", "api development", "mongodb", "mysql", "postgresql",
+    "linux", "agile", "scrum", "communication", "teamwork", "leadership",
+    "problem solving", "critical thinking", "project management"
+  ]
+}
